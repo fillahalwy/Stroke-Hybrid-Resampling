@@ -56,6 +56,3 @@ its numbers are not valid results.
 | Run log (versions, seeds, split, search spaces, selected hyperparameters) | `run_log.json` |
 
 All outputs are also collected in `results/results_bundle.zip`.
-
-## Citation
-[Add the article reference after publication.]
